@@ -1,0 +1,6 @@
+For JWT AUTHENTICATION 
+1. access token is needed[this is always sent with any request from the user for verification]
+2. refresh token is needed[for getting a new access token so the user can stay lodded in for long period of time]
+3. revoke token is needed[ this is for cases where the refresh token has been stolen and there is need for safety protocol]
+
+With this, the system is a bit safe from attacks
